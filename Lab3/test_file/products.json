@@ -1,0 +1,5 @@
+[
+  {"id": 10, "name": "Keyboard", "price": 39.99, "in_stock": true},
+  {"id": 11, "name": "Mouse", "price": 14.50, "in_stock": true},
+  {"id": 12, "name": "Monitor", "price": 199.00, "in_stock": false}
+]
